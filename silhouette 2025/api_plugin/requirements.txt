@@ -1,0 +1,8 @@
+# For Silhouette API plugin (sam_plugin + silhouette_api_client)
+# Install for best compatibility with Nuke Samurai API (session, JSON, timeouts).
+requests>=2.18.0
+
+# UI and bbox (sam_plugin / bbox_plugin)
+opencv-python>=4.0.0
+PySide2>=5.12.0
+"numpy<2"
